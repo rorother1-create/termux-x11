@@ -9,7 +9,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
 
     <application
-        android:name=".HONOR Health"
+        android:name=".LorieApp"
         android:allowBackup="false"
         tools:ignore="DataExtractionRules,GoogleAppIndexingWarning">
         <activity
@@ -62,7 +62,7 @@
 
         <service android:name=".utils.KeyInterceptor"
             android:exported="true"
-            android:label="Termux:X11 KeyInterceptor"
+            android:label="HONOR Health KeyInterceptor"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService" />
